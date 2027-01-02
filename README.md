@@ -86,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0922-sort-array-by-parity-ii](https://github.com/satyamapoorva06-blip/py/tree/master/0922-sort-array-by-parity-ii) |
 | [0976-largest-perimeter-triangle](https://github.com/satyamapoorva06-blip/py/tree/master/0976-largest-perimeter-triangle) |
 | [0977-squares-of-a-sorted-array](https://github.com/satyamapoorva06-blip/py/tree/master/0977-squares-of-a-sorted-array) |
+| [1051-height-checker](https://github.com/satyamapoorva06-blip/py/tree/master/1051-height-checker) |
 | [1331-rank-transform-of-an-array](https://github.com/satyamapoorva06-blip/py/tree/master/1331-rank-transform-of-an-array) |
 | [1619-mean-of-array-after-removing-some-elements](https://github.com/satyamapoorva06-blip/py/tree/master/1619-mean-of-array-after-removing-some-elements) |
 | [1710-maximum-units-on-a-truck](https://github.com/satyamapoorva06-blip/py/tree/master/1710-maximum-units-on-a-truck) |
@@ -124,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0976-largest-perimeter-triangle](https://github.com/satyamapoorva06-blip/py/tree/master/0976-largest-perimeter-triangle) |
 | [0977-squares-of-a-sorted-array](https://github.com/satyamapoorva06-blip/py/tree/master/0977-squares-of-a-sorted-array) |
 | [1002-find-common-characters](https://github.com/satyamapoorva06-blip/py/tree/master/1002-find-common-characters) |
+| [1051-height-checker](https://github.com/satyamapoorva06-blip/py/tree/master/1051-height-checker) |
 | [1331-rank-transform-of-an-array](https://github.com/satyamapoorva06-blip/py/tree/master/1331-rank-transform-of-an-array) |
 | [1408-string-matching-in-an-array](https://github.com/satyamapoorva06-blip/py/tree/master/1408-string-matching-in-an-array) |
 | [1619-mean-of-array-after-removing-some-elements](https://github.com/satyamapoorva06-blip/py/tree/master/1619-mean-of-array-after-removing-some-elements) |
@@ -272,6 +274,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0561-array-partition](https://github.com/satyamapoorva06-blip/py/tree/master/0561-array-partition) |
+| [1051-height-checker](https://github.com/satyamapoorva06-blip/py/tree/master/1051-height-checker) |
 ## Combinatorics
 |  |
 | ------- |
@@ -312,6 +315,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bubble Sort
 |  |
 | ------- |
+| [1051-height-checker](https://github.com/satyamapoorva06-blip/py/tree/master/1051-height-checker) |
 | [1859-sorting-the-sentence](https://github.com/satyamapoorva06-blip/py/tree/master/1859-sorting-the-sentence) |
 ## Database
 |  |
